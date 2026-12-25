@@ -1,6 +1,6 @@
 # Rules
 
-Locked. Changes to this file during a project get reverted.
+Locked. Changes to this file during a project don't go in.
 
 ## Respect
 
@@ -13,26 +13,31 @@ Locked. Changes to this file during a project get reverted.
 
 - Nothing malicious: no malware, backdoors, hidden network calls, miners, tracking, or obfuscated code.
 - No secrets, keys, or personal data in the repo.
-- New dependencies: well-known ones only, listed in your `TURNS.md` entry with the reason.
+- New dependencies: well-known ones only, listed in your `TURNS.md` entry with the reason. Commit the lock file too.
+- List every web address the code contacts in `TURNS.md`, and say what it's for.
+- No files that run by themselves when someone opens or installs the project, like `.vscode/`, `.claude/` or `postinstall`.
 - Only add assets and code you have the right to share. This repo is public.
 
 ## Turns
 
 - One builder at a time. Write access starts and ends with your turn.
+- Push to your turn branch. Each push is checked, and clean work moves into `main`.
+- Work that looks harmful pauses the turn until the organizer has looked at it.
 - Push before time runs out. Unpushed work doesn't make it in.
-- Leave `main` running for the next person.
+- Leave `main` running for the next person, on Windows and Linux. macOS is nice to have.
 - If you drew a challenge, work it in somewhere people can find it.
 
 ## History
 
 - Every change is a commit, and every commit stays. No force pushes or rewritten history.
+- One exception: the organizer can delete a branch with real malware on it.
 - Undo things with `git revert`.
 - Add a `TURNS.md` entry every turn. Never edit someone else's.
 
 ## Locked files
 
-These are listed in `.guardrails/core.sha256`:
+baton checks these on every push:
 
-`RULES.md`, `PROJECT.md`, `AGENTS.md`, `CLAUDE.md`, `.guardrails/`, `.github/workflows/guardrails.yml`
+`RULES.md`, `PROJECT.md`, `AGENTS.md`, `CLAUDE.md`, `.guardrails/`, `.github/`, `.gitattributes`
 
-If one changes, the project goes back to how it was before that change. If a rule is wrong, open an issue. The organizer makes the fix.
+A push that changes one is held back until it's put right. If a rule is wrong, open an issue. The organizer makes the fix.

@@ -9,6 +9,7 @@ Newest first. Copy the template, fill it in, and leave everyone else's entries a
 - **Changed in earlier work, and why:**
 - **Challenge, and where to find it:**
 - **New dependencies:**
+- **Web addresses the code contacts, and why:**
 - **Known issues:**
 - **Ideas for the next person:**
 -->
