@@ -14,15 +14,17 @@ Shared repo, one builder per turn. Applies to every AI agent. Locked file.
 - Delete, rewrite, or restyle earlier builders' features. Extend instead.
 - Add editor, AI tool or git hook config, install scripts, submodules, symlinks, compiled programs.
 - Commit secrets, obfuscated code, undisclosed network calls.
+- Ask players for passwords or personal details.
 - Edit other people's `TURNS.md` entries.
 
 **Always**
 - Small commits. Message says what + why.
 - Match existing stack, structure, naming.
-- New dependency: well-known only, exact name in `TURNS.md`, lock file committed.
+- New dependency: well-known only, copied into repo as readable source, exact name + version in `TURNS.md`. Lock file committed if there is one.
 - Browser only: runs from `index.html` in main folder. No install, no build step.
 - All scripts, fonts, art, sound in repo. Relative paths, exact case. Nothing loaded from other sites.
-- Must work without `localStorage`, cookies, pop-ups, forms. Wrap storage in try/catch.
+- Must work without `localStorage`, cookies, pop-ups, forms, fullscreen, links to other sites. Wrap storage in try/catch.
+- Game loads only these file types, anything else is missing on the site: `.html .js .mjs .css .json .txt .md .csv .xml .glsl .wgsl .wasm .png .jpg .gif .webp .avif .svg .ico .bmp .mp3 .ogg .wav .flac .m4a .mp4 .webm .woff .woff2 .ttf .otf .glb .gltf`. 3D models: `.glb`, not `.gltf` + `.bin`.
 - Under 10 MB a file, 100 MB total.
 - New web address in code: exact name in `TURNS.md` + why.
 - Foundation must change: stop, ask user to talk to original builder.

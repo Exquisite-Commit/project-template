@@ -29,7 +29,9 @@ When your turn ends, people can play it on the project page. For that to work:
 - **It's a web page.** It opens from `index.html` in the main folder, with nothing to install and no build step.
 - **Everything it uses is in the repo:** scripts, fonts, pictures and sounds. Files from other sites won't load there.
 - **Links between files are relative,** like `art/moon.png`, not `/art/moon.png`. Capital letters have to match exactly.
-- **It works without saved data.** `localStorage`, cookies, pop-ups and forms are blocked there, so the game has to carry on without them.
+- **It uses common web file types.** Only these load there: `.html .js .mjs .css .json .txt .md .csv .xml .glsl .wgsl .wasm .png .jpg .gif .webp .avif .svg .ico .bmp .mp3 .ogg .wav .flac .m4a .mp4 .webm .woff .woff2 .ttf .otf .glb .gltf`. Anything else is missing on the site, even if it works on your computer. For 3D models use `.glb`, because the `.bin` files that go with `.gltf` don't load.
+- **It works without saved data.** `localStorage`, cookies, pop-ups, forms, fullscreen and links to other sites are blocked there, so the game has to carry on without them.
+- **It never asks players for a password or personal details.**
 - **It stays small:** under 10 MB a file and 100 MB in total. Bigger files are left out, and a bigger project can't be played.
 
 **Add a picture too.** Save a new screenshot as `picture.png` in the main folder before your turn ends. It shows on the project page after the handoff.
