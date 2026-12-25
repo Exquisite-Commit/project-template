@@ -38,6 +38,6 @@ Locked. Changes to this file during a project don't go in.
 
 baton checks these on every push:
 
-`RULES.md`, `PROJECT.md`, `AGENTS.md`, `CLAUDE.md`, `.guardrails/`, `.github/`
+`RULES.md`, `PROJECT.md`, `AGENTS.md`, `CLAUDE.md`, `.guardrails/`, `.github/`, `.gitattributes`
 
 A push that changes one is held back until it's put right. If a rule is wrong, open an issue. The organizer makes the fix.

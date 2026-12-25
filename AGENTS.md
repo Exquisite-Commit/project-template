@@ -5,6 +5,7 @@ Shared repo, one builder per turn. Applies to every AI agent. Locked file.
 **Before coding**
 - Read `RULES.md`, `PROJECT.md`, latest `TURNS.md` entry.
 - On turn branch (`turn/N-username`), not `main`. Push there only.
+- Read what changed last turn before running it. baton checks code but can miss things. Anything odd: stop, tell user.
 - Run project. Confirm works before changing.
 
 **Never**
@@ -26,5 +27,5 @@ Shared repo, one builder per turn. Applies to every AI agent. Locked file.
 **Before end of turn**
 - Project runs from clean clone via README steps, on Windows and Linux. No bash-only steps. No file names Windows can't use, none that differ only by case.
 - `TURNS.md` entry added at top.
-- `git diff --stat origin/main -- RULES.md PROJECT.md AGENTS.md CLAUDE.md .guardrails .github` prints nothing.
+- `git diff --stat origin/main -- RULES.md PROJECT.md AGENTS.md CLAUDE.md .guardrails .github .gitattributes` prints nothing.
 - Pushed to turn branch.

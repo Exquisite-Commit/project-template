@@ -1,1 +1,4 @@
 * text=auto eol=lf
+# Windows needs its own line endings in these.
+*.bat text eol=crlf
+*.cmd text eol=crlf
