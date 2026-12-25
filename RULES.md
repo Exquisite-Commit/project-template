@@ -24,7 +24,7 @@ Locked. Changes to this file during a project don't go in.
 - Push to your turn branch. Each push is checked, and clean work moves into `main`.
 - Work that looks harmful pauses the turn until the organizer has looked at it.
 - Push before time runs out. Unpushed work doesn't make it in.
-- Leave `main` running for the next person.
+- Leave `main` running for the next person, on Windows and Linux. macOS is nice to have.
 - If you drew a challenge, work it in somewhere people can find it.
 
 ## History
@@ -36,7 +36,7 @@ Locked. Changes to this file during a project don't go in.
 
 ## Locked files
 
-`bash .guardrails/check.sh` tells you if you changed one by accident:
+baton checks these on every push:
 
 `RULES.md`, `PROJECT.md`, `AGENTS.md`, `CLAUDE.md`, `.guardrails/`, `.github/`
 
