@@ -25,3 +25,7 @@ Each push is checked, and clean work moves into `main` by itself. If something i
 ## Running the project
 
 > First builder: replace this with the exact steps to install and run it on Windows and Linux. Everyone after: keep it true.
+
+## License
+
+[MIT](LICENSE). Anyone can use, change and share this, as long as they keep the notice. By building here, you share your part under the same terms, so only add things you're allowed to share that way.
