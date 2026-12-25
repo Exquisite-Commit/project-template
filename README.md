@@ -28,4 +28,4 @@ Each push is checked, and clean work moves into `main` by itself. If something i
 
 ## License
 
-[MIT](LICENSE). Anyone can use, change and share this, as long as they keep the notice. By building here, you share your part under the same terms, so only add things you're allowed to share that way.
+[MIT](LICENSE). Anyone can use, change and share this, as long as they keep the notice. By building here, you share your part under the same terms, so only add things you're allowed to share that way. The `LICENSE` file is locked, so baton holds back a push that changes it.
