@@ -1,4 +1,4 @@
-# Exquisite Commit project
+# ExCommit project
 
 One repo. One builder at a time. Each person gets a turn, builds on what's there, and passes it on.
 
