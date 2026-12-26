@@ -3,6 +3,7 @@
 Shared repo, one builder per turn. Applies to every AI agent. Locked file.
 
 **Before coding**
+- User says it's their turn, or asks to get started: follow `.guardrails/START.md`.
 - Read `RULES.md`, `PROJECT.md`, latest `TURNS.md` entry.
 - On turn branch (`turn/N-username`), not `main`. Push there only.
 - Read what changed last turn before running it. baton checks code but can miss things. Anything odd: stop, tell user.
