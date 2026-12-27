@@ -65,6 +65,7 @@ After their OK: put the plan at the top of a new `TURNS.md` entry, then make the
 - If "Running the project" in `README.md` is still the placeholder, write the run steps there.
 - Do the "Before end of turn" list in `AGENTS.md`. Finish the `TURNS.md` entry. Can't take `picture.png`? Ask them for one.
 - Push. Then they leave a note and press "Fold" on the project page. That's their button, not yours.
+- Web page projects: then tell them, "To play it on your phone, open the project page on the phone, tap **Put it on your phone** and add it to your home screen. It shows your turn once the turn has ended, and newer turns after that."
 
 ## Browser only
 
